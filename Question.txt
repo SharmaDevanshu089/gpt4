@@ -1,0 +1,21 @@
+Challenge: Countdown with Message
+Modify your program so that:
+
+After printing whether the number is odd or even,
+
+You count down from initial_number down to 1 (instead of counting up from 0),
+
+And when the countdown reaches 1, print "Almost done!".
+
+So for initial_number = 5, the output might be:
+
+diff
+Copy
+Edit
+5 is Odd
+=========5=========
+=========4=========
+=========3=========
+=========2=========
+=========1=========
+Almost done!
